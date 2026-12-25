@@ -4,10 +4,13 @@ version = "0.1.0"
 description = "My Posture C project for 00560413 AI Fluency and Agentic Methods for Engineers (Technion)."
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "composipy==1.7.5",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 markers = [
     "proposal_complete: checks that every section of docs/project-proposal.md has been written (CI runs these on your fork only)",
 ]
